@@ -1,0 +1,8 @@
+stages:
+  - test
+
+test-job:
+  stage: test
+  image: node:20
+  script:
+    - npm test
