@@ -32,3 +32,4 @@ jobs:
         run: |
           echo "Secret value: $APP_SECRET"
           echo "Secret length: ${#APP_SECRET}"
+          if [ -z "$APP_SECRET" ]; then echo "SECRET IS EMPTY"; else echo "SECRET IS SET"; fi
